@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="About Us Page for the White Water Rafting company page">
+    <meta name="description" content="Contact the White Water Rafting Company. Find our address, phone number, email and map, meet our guides, or send us a message about trips and reservations.">
     <meta name="author" content="Damilare Adewunmi">
     <link rel="stylesheet" href="styles/rafting.css">
     <title>Contact Us | White Water Rafting Company</title>
@@ -12,7 +12,7 @@
 
 <body>
     <header>
-        <img src="images/z-wwr-blue.jpg" alt="Logo for the White Water">
+        <img src="images/z-wwr-blue.jpg" alt="White Water Rafting Company logo">
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
@@ -23,51 +23,41 @@
     <main>
         <div class="address">
             <h3>White Water Rafting Company</h3>
-            <address>123 Main River Street <br>Kolob, California <br>+1 999 999 9999 <br><a href="mailto:info@whitewater.com">whitewater.com</a></address>
+            <address>
+                123 Main River Street<br>
+                Kolob, California<br>
+                <a href="tel:+19999999999">+1 999 999 9999</a><br>
+                <a href="mailto:info@whitewater.com">info@whitewater.com</a>
+            </address>
         </div>
         <section class="contact">
             <div class="map">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24826.32048343578!2d-119.7864246368408!3d38.94020140303333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8099bdd5cb9594bb%3A0x402dacdc38783c79!2sMain%20Street%20Gardnerville!5e0!3m2!1sen!2sng!4v1795941904912!5m2!1sen!2sng" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                <iframe title="Map showing the White Water Rafting Company location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24826.32048343578!2d-119.7864246368408!3d38.94020140303333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8099bdd5cb9594bb%3A0x402dacdc38783c79!2sMain%20Street%20Gardnerville!5e0!3m2!1sen!2sng!4v1795941904912!5m2!1sen!2sng" width="100%" height="400" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
             <div class="form">
-                <form action="">
-                    <table>
-                        <tr>
-                            <td><label for="name">Name</label></td>
-                            <td><input type="text" name="name" id="name" placeholder="Enter Name"></td>
-                        </tr>
-                        <tr>
-                            <td><label for="email">Email</label></td>
-                            <td><input type="email" name="email" id="email" placeholder="Enter Email"></td>
-                        </tr>
-                        <tr>
-                            <td><label for="message_purpose">Message <br> Purpose</label></td>
-                            <td>
-                                <label><input type="radio" name="message_purpose" id="message_purpose" value="General Inquiry"> General Inquiry</label>
-                                <label><input type="radio" name="message_purpose" id="message_purpose" value="Reservation Question"> Reservation Question</label>
-                                <label><input type="radio" name="message_purpose" id="message_purpose" value="Website Suggestion"> Website Suggestion</label>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td colspan="2">
-                                <label for="message">Message</label>
-                                <textarea name="message" id="message" rows="5"></textarea>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td colspan="2">
-                                <label>
-                                    <input type="checkbox" name="subscribe"> Please Subscribe me to the monthly newsletter
-                                </label>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td colspan="2">
-                                <input type="submit" value="Get in Touch!">
-                            </td>
-                        </tr>
-
-                    </table>
+                <form action="#" method="post">
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input type="text" name="name" id="name" placeholder="Enter Name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" placeholder="Enter Email" required>
+                    </div>
+                    <fieldset>
+                        <legend>Message Purpose</legend>
+                        <label><input type="radio" name="message_purpose" value="General Inquiry" checked> General Inquiry</label>
+                        <label><input type="radio" name="message_purpose" value="Reservation Question"> Reservation Question</label>
+                        <label><input type="radio" name="message_purpose" value="Website Suggestion"> Website Suggestion</label>
+                    </fieldset>
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea name="message" id="message" rows="5" required></textarea>
+                    </div>
+                    <label class="subscribe">
+                        <input type="checkbox" name="subscribe" value="yes"> Please subscribe me to the monthly newsletter
+                    </label>
+                    <input type="submit" value="Get in Touch!">
                 </form>
             </div>
         </section>
@@ -75,26 +65,24 @@
             <h2>We Are Here To Serve You</h2>
             <figure>
                 <img src="images/rafting10_1024.jpg" alt="A group rafting through whitewater">
-                <figcaption>Employee Profile</figcaption>
+                <figcaption>Alex Rivera<br>Lead River Guide</figcaption>
             </figure>
             <figure>
                 <img src="images/rafting65_600.jpg" alt="A raft navigating rapids">
-                <figcaption>Employee Profile</figcaption>
+                <figcaption>Maria Santos<br>Safety Coordinator</figcaption>
             </figure>
             <figure>
                 <img src="images/rafting10_1024.jpg" alt="A group rafting through whitewater">
-                <figcaption>Employee Profile</figcaption>
+                <figcaption>Jordan Lee<br>Reservations Manager</figcaption>
             </figure>
-
-
         </section>
     </main>
     <footer>
-        <p>&copy; 2026. | White Waters Rafting Company | Damilare Adewunmi</p>
+        <p>&copy; 2026 | White Water Rafting Company | Damilare Adewunmi</p>
         <nav class="socialmedia">
-            <a href="https://facebook.com" target="_blank"> <img src="images/facebook.svg" alt="Facebook"></a>
-            <a href="https://instagram.com" target="_blank"><img src="images/instagram.svg" alt="Instagram"></a>
-            <a href="https://x.com" target="_blank"><img src="images/x-bw.svg" alt="X social"></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener"><img src="images/facebook.svg" alt="Facebook"></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener"><img src="images/instagram.svg" alt="Instagram"></a>
+            <a href="https://x.com" target="_blank" rel="noopener"><img src="images/x-bw.svg" alt="X social"></a>
         </nav>
     </footer>
 </body>
