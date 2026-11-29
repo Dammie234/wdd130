@@ -166,7 +166,13 @@ h2 {
     text-align: center;
 }
 
-.address h3 {
+.address h1 {
+    position: static;
+    width: auto;
+    padding: 0;
+    opacity: 1;
+    background-color: transparent;
+    color: var(--primary-color);
     margin-bottom: 10px;
 }
 
@@ -222,7 +228,7 @@ textarea {
     resize: vertical;
 }
 
-input[type="submit"] {
+button[type="submit"] {
     width: 100%;
     padding: 12px;
     font-size: 1rem;
@@ -234,8 +240,8 @@ input[type="submit"] {
     cursor: pointer;
 }
 
-input[type="submit"]:hover,
-input[type="submit"]:focus {
+button[type="submit"]:hover,
+button[type="submit"]:focus {
     background-color: var(--accent1-color);
     border-color: var(--accent1-color);
 }

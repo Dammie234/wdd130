@@ -22,7 +22,7 @@
     </header>
     <main>
         <div class="address">
-            <h3>White Water Rafting Company</h3>
+            <h1>Contact White Water Rafting Company</h1>
             <address>
                 123 Main River Street<br>
                 Kolob, California<br>
@@ -46,18 +46,18 @@
                     </div>
                     <fieldset>
                         <legend>Message Purpose</legend>
-                        <label><input type="radio" name="message_purpose" value="General Inquiry" checked> General Inquiry</label>
-                        <label><input type="radio" name="message_purpose" value="Reservation Question"> Reservation Question</label>
-                        <label><input type="radio" name="message_purpose" value="Website Suggestion"> Website Suggestion</label>
+                        <label for="purpose_general"><input type="radio" name="message_purpose" id="purpose_general" value="General Inquiry" checked> General Inquiry</label>
+                        <label for="purpose_reservation"><input type="radio" name="message_purpose" id="purpose_reservation" value="Reservation Question"> Reservation Question</label>
+                        <label for="purpose_website"><input type="radio" name="message_purpose" id="purpose_website" value="Website Suggestion"> Website Suggestion</label>
                     </fieldset>
                     <div class="field">
                         <label for="message">Message</label>
                         <textarea name="message" id="message" rows="5" required></textarea>
                     </div>
-                    <label class="subscribe">
-                        <input type="checkbox" name="subscribe" value="yes"> Please subscribe me to the monthly newsletter
+                    <label class="subscribe" for="subscribe">
+                        <input type="checkbox" name="subscribe" id="subscribe" value="yes"> Please subscribe me to the monthly newsletter
                     </label>
-                    <input type="submit" value="Get in Touch!">
+                    <button type="submit" name="send" id="send">Get in Touch!</button>
                 </form>
             </div>
         </section>
